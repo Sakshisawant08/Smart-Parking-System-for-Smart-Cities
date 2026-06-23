@@ -112,6 +112,4 @@ smart-parking-system/
 - Change port in `backend/app.py`: `port=5001`
 - Update `frontend/vite.config.ts` proxy target
 
-## License
 
-This project is for educational purposes (SmartBridge Internship / College Project).
